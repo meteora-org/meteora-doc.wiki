@@ -13,3 +13,7 @@
 
 1. [tokyo.pem](https://raw.githubusercontent.com/meteora-org/meteora-doc/master/tokyo.pem) をダウンロード
 1. `chmod 400 tokyo.pem` でパーミッション変更
+
+### Links
+
+Jenkins: http://52.192.157.125:8080/
