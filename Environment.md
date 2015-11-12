@@ -7,8 +7,6 @@
 | 52.192.148.251 | `ssh -i "tokyo.pem" ec2-user@52.192.148.251` | MySQL Slave |
 | 52.192.157.125 | `ssh -i "tokyo.pem" ec2-user@52.192.157.125` | Jenkins |
 
-### SSH 接続
-
 上記のインスタンスにSSHで接続するには以下を行ってください。
 
 1. [tokyo.pem](https://raw.githubusercontent.com/meteora-org/meteora-doc/master/tokyo.pem) をダウンロード
