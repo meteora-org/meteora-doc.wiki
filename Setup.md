@@ -86,7 +86,7 @@ start slave;
 ```
 
 
-スキーマとユーザーを作成する
+#### スキーマ作成
 
 ```
 CREATE SCHEMA IF NOT EXISTS `meteora` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci ;
