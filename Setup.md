@@ -19,6 +19,8 @@ sudo chown ec2-user:ec2-user /var/log/meteora-web
 
 ## Mysql
 
+#### インストール
+
 mysql-serverのインストール
 
 ```
@@ -36,14 +38,6 @@ $ vim /etc/my.cnf
 $ service mysqld restart
 $ mysql -uroot -p
 mysql> SET PASSWORD= '';
-```
-
-スキーマとユーザーを作成する
-
-```
-CREATE SCHEMA IF NOT EXISTS `meteora` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci ;
-CREATE USER 'meteora-usr'@'%' ;
-GRANT ALL PRIVILEGES ON TABLE `meteora`.* TO 'meteora-usr'@'%' IDENTIFIED BY "" ;
 ```
 
 #### レプリケーション
@@ -88,6 +82,15 @@ slave に dump を入れ、SLAVE START する
 
 ```
 mysql -uroot -p < replication.mysqldump;
-START SLAVE;
+start slave;
+```
+
+
+スキーマとユーザーを作成する
+
+```
+CREATE SCHEMA IF NOT EXISTS `meteora` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci ;
+CREATE USER 'meteora-usr'@'%' ;
+GRANT ALL PRIVILEGES ON TABLE `meteora`.* TO 'meteora-usr'@'%' IDENTIFIED BY "" ;
 ```
 
