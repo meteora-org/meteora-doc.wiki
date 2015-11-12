@@ -1,4 +1,4 @@
-## Node app
+## Node and Java server
 
 node.js、npmのインストール
 
@@ -8,16 +8,23 @@ sudo yum install nodejs npm --enablerepo=epel
 # sudo yum install gcc gcc-c++
 ```
 
+Javaのインストール
+
+```
+sudo yum install java-1.8.0-openjdk java-1.8.0-openjdk-devel
+sudo alternatives --config java # 1.8を選択
+```
+
 必要なディレクトリの作成
 
 ```
 sudo mkdir /opt/app
 sudo chown ec2-user:ec2-user /opt/app
-sudo mkdir /var/log/meteora-web
-sudo chown ec2-user:ec2-user /var/log/meteora-web
+sudo mkdir /var/log/meteora
+sudo chown ec2-user:ec2-user /var/log/meteora
 ```
 
-## Mysql
+## Mysql server
 
 #### インストール
 
@@ -93,4 +100,3 @@ CREATE SCHEMA IF NOT EXISTS `meteora` DEFAULT CHARACTER SET utf8 COLLATE utf8_ge
 CREATE USER 'meteora-usr'@'%' ;
 GRANT ALL PRIVILEGES ON TABLE `meteora`.* TO 'meteora-usr'@'%' IDENTIFIED BY "" ;
 ```
-
