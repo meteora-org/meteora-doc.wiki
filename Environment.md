@@ -14,6 +14,10 @@
 1. [tokyo.pem](https://raw.githubusercontent.com/meteora-org/meteora-doc/master/tokyo.pem) をダウンロード
 1. `chmod 400 tokyo.pem` でパーミッション変更
 
+### MySQL
+
+| Master | `mysql -h52.192.150.26 -umeteora-usr` |
+| Slave | `mysql -h52.192.148.251 -umeteora-usr` |
 ### Links
 
 Jenkins: http://52.192.157.125:8080/
