@@ -16,6 +16,8 @@
 
 ### MySQL
 
+|Role|Connect|
+|-------|------|------|
 | Master | `mysql -h52.192.150.26 -umeteora-usr` |
 | Slave | `mysql -h52.192.148.251 -umeteora-usr` |
 ### Links
