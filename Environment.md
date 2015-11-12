@@ -18,7 +18,8 @@
 |-------|------|------|
 | Master | `mysql -h52.192.150.26 -umeteora-usr` |
 | Slave | `mysql -h52.192.148.251 -umeteora-usr` |
+
 ### Links
 
-Web: http://52.192.150.36:3000/
-Jenkins: http://52.192.157.125:8080/
+- Web: http://52.192.150.36:3000/
+- Jenkins: http://52.192.157.125:8080/
