@@ -75,7 +75,7 @@ CHANGE MASTER TO MASTER_HOST='52.69.199.175', MASTER_USER='repl', MASTER_PASSWOR
 master で dump をとる
 
 ```
-mysqldump -uroot --master-data=1 --single-transaction --all-databases --flush-logs > replication.mysqldump;
+mysqldump -uroot --master-data=1 --single-transaction --all-databases --flush-logs > /tmp/replication.mysqldump;
 ```
 
 slave に dump を入れ、SLAVE START する
