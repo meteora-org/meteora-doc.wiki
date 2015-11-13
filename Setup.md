@@ -19,9 +19,9 @@ sudo alternatives --config java # 1.8を選択
 
 ```
 sudo mkdir /opt/app
-sudo chown ec2-user:ec2-user /opt/app
+sudo chown player:player /opt/app
 sudo mkdir /var/log/meteora
-sudo chown ec2-user:ec2-user /var/log/meteora
+sudo chown player:player /var/log/meteora
 ```
 
 ## Mysql server
